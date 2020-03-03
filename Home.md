@@ -14,6 +14,7 @@ official matchmaking.
 - [Bunnyhop](https://github.com/y3ll0wlife/Eclipse/wiki/Features#bunnyhop)
 - [Skin Changer](https://github.com/y3ll0wlife/Eclipse/wiki/Features#skin-changer)
 - [Thirdperson](https://github.com/y3ll0wlife/Eclipse/wiki/Features#thirdperson)
+- [Fov](https://github.com/y3ll0wlife/Eclipse/wiki/Features#fov)
 
 ### [**Aim**](https://github.com/y3ll0wlife/Eclipse/wiki/Features#aim)
 - [Triggerbot](https://github.com/y3ll0wlife/Eclipse/wiki/Features#triggerbot)
